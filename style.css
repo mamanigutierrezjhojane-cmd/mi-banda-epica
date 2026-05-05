@@ -1,0 +1,20 @@
+body{
+    font-family: 'open sans' , sans-serif;
+}
+
+h1, h2{
+    font-family: 'bebas neue' , sans-serif;
+}
+
+#Titulo_Principal{
+    background-color: #ff5733;
+    color: white;
+    text-align: center;
+    padding: 20px
+}
+
+.dato-curioso{
+    background-color: #f9e79f;
+    padding: 10px;
+    border-radius: 5px;
+}
